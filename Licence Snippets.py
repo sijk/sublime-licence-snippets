@@ -3,7 +3,10 @@ import os.path
 import re
 import sublime
 
-from collections import Callable
+try:
+    from collections.abc import Callable
+except ImportError:  # Sublime Text 2
+    from collections import Callable
 from datetime import date
 import platform
 
